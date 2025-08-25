@@ -9,7 +9,7 @@ export default function App() {
       <View style={styles.box}>
         <Text style={styles.title}>Welcome to</Text>
         <Text style={styles.highlight}>React & Node</Text>
-        <Text style={styles.subtitle}>Your journey starts here 🚀</Text>
+        <Text style={styles.subtitle}>Your journey starts here now 🚀</Text>
       </View>
     </LinearGradient>
   );
